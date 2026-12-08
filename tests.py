@@ -7,6 +7,10 @@ class CalcDescontoTest(unittest.TestCase):
         result = calcula_desconto(99)
         self.assertEqual(result, False)
 
+    def test_total_compras_100(self):
+        result = calcula_desconto(100)
+        self.assertEqual(result, 10)
+
     def test_total_compras_acima_100(self):
         result = calcula_desconto(101)
         self.assertEqual(result, 10)

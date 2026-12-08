@@ -56,11 +56,10 @@ Teste de "Compras abaixo de R$ 100: sem desconto" da atividade, deu erro pq não
 
 **Teste**
 
-![alt text](images/image-10.png)
-
+![alt text](images/image-21.png)
 **Função**
 
-![alt text](images/image-11.png)
+![alt text](images/image-22.png)
 
 **Resultado**
 
@@ -97,6 +96,8 @@ Teste de "Compras abaixo de R$ 100: sem desconto" da atividade, deu erro pq não
 **Resultado Final**
 
 ![alt text](images/image-19.png)
+
+**Refatoração da função**
 
 ---
 
