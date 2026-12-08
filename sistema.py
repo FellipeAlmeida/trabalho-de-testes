@@ -11,5 +11,5 @@ def calcula_desconto(total_compras):
             return 10
 
 
-        return False
+        return 0
 
