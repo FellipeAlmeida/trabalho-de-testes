@@ -153,7 +153,7 @@ Porque o sistema está sobrecarregado. Provavelmente recursos como CPU, memória
 
 Foi analisada a versão mobile da Amazon (amazon.com) no PageSpeed Insights:
 
-![Resultado da Amazon no PageSpeed Insights](images/image-21.png)
+![Resultado da Amazon no PageSpeed Insights]
 
 | Indicador (Mobile) | Exercício     | Amazon                | Comparação          |
 | ------------------ | ------------- | --------------------- | ------------------- |
